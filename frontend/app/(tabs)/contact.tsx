@@ -72,7 +72,7 @@ export default function ContactScreen() {
       setEmail('');
       setService(null);
       setMessage('');
-    } catch (e) {
+    } catch {
       showToast({ type: 'err', text: 'Could not send. Please try again or call us.' });
     } finally {
       setSubmitting(false);
@@ -130,7 +130,7 @@ export default function ContactScreen() {
 
           {/* Form */}
           <Text style={styles.formHeading}>Request a Free Quote</Text>
-          <Text style={styles.formSub}>Fill in the details and we'll get back to you within a business day.</Text>
+          <Text style={styles.formSub}>Fill in the details and we{'\u2019'}ll get back to you within a business day.</Text>
 
           <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
             <Field label="Customer Name">

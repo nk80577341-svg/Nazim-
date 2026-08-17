@@ -2,8 +2,7 @@ import React from 'react';
 import { Pressable, StyleSheet, View, Linking, Platform } from 'react-native';
 import { Feather, FontAwesome } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
-import { colors, shadow, spacing } from '../theme';
-import { CONTACT } from '../theme';
+import { colors, shadow, spacing, CONTACT } from '../theme';
 
 export const openWhatsApp = () => {
   const msg = encodeURIComponent(CONTACT.whatsappMessage);

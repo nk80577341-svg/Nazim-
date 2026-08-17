@@ -185,7 +185,7 @@ export default function HomeScreen() {
                     <Feather key={i} name="star" size={14} color={colors.brandPrimary} />
                   ))}
                 </View>
-                <Text style={styles.reviewQuote}>"{t.quote}"</Text>
+                <Text style={styles.reviewQuote}>{'\u201C'}{t.quote}{'\u201D'}</Text>
                 <View>
                   <Text style={styles.reviewName}>{t.name}</Text>
                   <Text style={styles.reviewMeta}>{t.role ? `${t.role} · ` : ''}{t.location}</Text>
