@@ -1,0 +1,183 @@
+{
+  "app_name": "A2Z Windows & Doors",
+  "personality": "1 iOS-Native Clean (Variant: Serif Headings for Premium Trust)",
+  "personality_one_liner": "A premium, editorial-style showcase of craftsmanship that feels established, trustworthy, and elegantly tactile.",
+  "color": {
+    "surface": "#FFFFFF",
+    "onSurface": "#121212",
+    "surfaceSecondary": "#F5F5F5",
+    "onSurfaceSecondary": "#2A2A2A",
+    "surfaceTertiary": "#EAEAEA",
+    "onSurfaceTertiary": "#404040",
+    "surfaceInverse": "#121212",
+    "onSurfaceInverse": "#FFFFFF",
+    "brand": "#D4AF37",
+    "brandPrimary": "#D4AF37",
+    "onBrandPrimary": "#121212",
+    "brandSecondary": "#121212",
+    "onBrandSecondary": "#FFFFFF",
+    "brandTertiary": "#F4ECD8",
+    "onBrandTertiary": "#8A6D1C",
+    "success": "#2D6A4F",
+    "onSuccess": "#FFFFFF",
+    "warning": "#F5A623",
+    "onWarning": "#121212",
+    "error": "#D90429",
+    "onError": "#FFFFFF",
+    "info": "#4A4A4A",
+    "onInfo": "#FFFFFF",
+    "border": "#E5E5E5",
+    "borderStrong": "#CCCCCC",
+    "divider": "#F0F0F0"
+  },
+  "typography": {
+    "displayFontFamily": "Playfair Display",
+    "textFontFamily": "Plus Jakarta Sans",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Generous iOS-native rhythmic spacing to let premium imagery breathe. Use 2xl or 3xl between sections.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": "1",
+  "navigation": "bottom_tabs",
+  "icon_set": "Feather",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Use frosted glass on the sticky top navigation to overlay content elegantly.",
+      "Use glass on floating WhatsApp and Call action buttons.",
+      "Use glass overlay headers on bottom sheets."
+    ],
+    "dont's": [
+      "Do not blur standard list rows or form inputs.",
+      "Do not over-stack blur elements."
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Home",
+      "purpose": "A premium single-scroll landing page building trust and showcasing hero imagery with clear conversion actions.",
+      "states": {
+        "loading": "Centered brand-colored spinner.",
+        "empty": "Not applicable for static home layout.",
+        "error": "Failed to load content. Retry button."
+      },
+      "layout": "Sticky Top Nav (Logo Left, Get Quote Right) -> Hero Section (Full-bleed image + Top-down Gradient Scrim + H1 + Subtitle + Primary CTA) -> Trust Badges (Horizontal scroll row) -> About Us (Text block + Side Image) -> Services Preview Grid -> Why Choose Us (Icon list) -> Testimonials Carousel -> Footer."
+    },
+    {
+      "name": "Services",
+      "purpose": "List of core interior and exterior capabilities with quick CTAs.",
+      "states": {
+        "loading": "Skeleton grid.",
+        "empty": "No services found.",
+        "error": "Failed to load services."
+      },
+      "layout": "Grid of cards. Each card has a cover image, title, and a 'Get Quote' secondary button. Generous md padding between cards."
+    },
+    {
+      "name": "Products",
+      "purpose": "Showcase specific premium products as a catalog.",
+      "states": {
+        "loading": "Skeleton masonry.",
+        "empty": "No products available.",
+        "error": "Error loading product catalog."
+      },
+      "layout": "Masonry or modular grid displaying specific items (e.g., UPVC Windows, Sliding Systems). Emphasize 'Shop-the-Look' visual presentation."
+    },
+    {
+      "name": "Gallery",
+      "purpose": "Visual proof of past work and craftsmanship.",
+      "states": {
+        "loading": "Grid skeleton.",
+        "empty": "No photos in this category yet.",
+        "error": "Error loading gallery."
+      },
+      "layout": "Sticky horizontal filter chips (All | Windows | Doors | Glass Work | Aluminium | Interior) followed by a 2-column masonry image grid. Tapping opens full screen."
+    },
+    {
+      "name": "Contact",
+      "purpose": "Lead generation form and direct communication channels.",
+      "states": {
+        "loading": "Spinner.",
+        "empty": "N/A",
+        "error": "Form submission failed."
+      },
+      "layout": "Top section with contact info (Email, Address). Below, a clean form (Name, Phone, Email, Service dropdown, Message). Sticky submit CTA."
+    }
+  ],
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1724582586529-62622e50c0b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxzbGlkaW5nJTIwZ2xhc3MlMjBkb29yJTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3ODY5OTYzNTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Modern living room with sliding glass door"
+    },
+    "service_aluminium_windows": {
+      "url": "https://images.pexels.com/photos/9729590/pexels-photo-9729590.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Aluminium window frame construction"
+    },
+    "service_glass_partition": {
+      "url": "https://images.pexels.com/photos/5483051/pexels-photo-5483051.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Spacious empty office with glass walls"
+    },
+    "service_shower_glass": {
+      "url": "https://images.pexels.com/photos/8089164/pexels-photo-8089164.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Contemporary bathroom featuring glass shower"
+    },
+    "service_balcony": {
+      "url": "https://images.pexels.com/photos/25287759/pexels-photo-25287759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Modern balcony overlooking the ocean"
+    },
+    "about_us_image": {
+      "url": "https://images.unsplash.com/photo-1724582586458-a51791349977?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxzbGlkaW5nJTIwZ2xhc3MlMjBkb29yJTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3ODY5OTYzNTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Premium interior space"
+    }
+  },
+  "haptics": {
+    "button_press": "light",
+    "tab_change": "selection",
+    "form_submit": "medium",
+    "filter_chip_select": "light"
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the '1 iOS-Native Clean' personality but with the premium typography twist (Playfair Display for headers).",
+    "Use a pure White surface with Dark Charcoal text. The primary accent is Gold/Amber (#D4AF37). Do NOT use any blue, purple, or indigo tones.",
+    "Implement a 'Gallery Minimalist' layout for the UI: thin-stroke icons (Feather), generous whitespace between elements, and soft borders.",
+    "Text on images MUST follow the zero-tolerance gradient scrim rule (Top-to-bottom transparent to >=70% surfaceInverse). Text on images uses the onSurfaceInverse token.",
+    "For the Home screen, implement a sticky top nav bar with the Logo on the left and 'Get Quote' on the right, utilizing glassmorphism over scrollable content.",
+    "Provide a persistent floating action button layout: WhatsApp and Call buttons on all main screens (often grouped in the bottom right, clearing the safe area).",
+    "Ensure the hero heading aligns with the brief: 'Transform Your Space with Premium Windows, Doors & Interiors.'",
+    "For Services and Gallery screens, use the provided high-quality Unsplash and Pexels URLs. Do not use random placeholders.",
+    "The Gallery must have horizontal scrollable filter chips. When a chip is active, highlight it with the brandPrimary color.",
+    "Make sure forms have labels ABOVE the inputs. Keep the design accessible, premium, and free of dense AI-like corporate elements."
+  ]
+}
